@@ -1,0 +1,17 @@
+# Build output (l'exe est publié dans les Releases GitHub)
+dist/
+*.exe
+*.pdb
+
+# Réglages et captures personnels générés à côté de l'exe
+config.ini
+zone_verrou.png
+zone_succes.png
+alarme.wav
+
+# Éditeurs / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
